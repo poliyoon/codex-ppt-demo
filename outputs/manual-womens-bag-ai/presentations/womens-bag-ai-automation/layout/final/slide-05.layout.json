@@ -1,0 +1,922 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/jdr0ag",
+    "id": "jdr0ag",
+    "slide": 5,
+    "layoutId": "3e454a8c-0127-449f-b972-e050a12100ed",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "d6441843-a824-41e5-afc0-3d2b18dc03fa",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Malgun Gothic"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "3e454a8c-0127-449f-b972-e050a12100ed",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "d6441843-a824-41e5-afc0-3d2b18dc03fa",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "d6441843-a824-41e5-afc0-3d2b18dc03fa",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/61032lsz",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/obm58z25",
+      "id": "2",
+      "bbox": [
+        760,
+        0,
+        520,
+        720
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "7cc4beb5-ebde-4481-9bc7-dd64defbc8dd",
+        "contentType": "image/png",
+        "byteLength": 1743103
+      }
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/o7qpg3ex",
+      "id": "3",
+      "bbox": [
+        720,
+        0,
+        100,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(255, 255, 255, 0.86667)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vy90je9c",
+      "id": "4",
+      "name": "kicker-5-marker",
+      "bbox": [
+        56,
+        34,
+        42,
+        26
+      ],
+      "geometry": "rect",
+      "fillColor": "#1E3932",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6dcbulwv",
+      "id": "5",
+      "bbox": [
+        56,
+        38,
+        42,
+        18
+      ],
+      "geometry": "rect",
+      "text": "05",
+      "textPreview": "05",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "Malgun Gothic",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "05"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "05",
+          "runs": [
+            {
+              "index": 1,
+              "text": "05",
+              "fontSize": 11,
+              "typeface": "Malgun Gothic",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d4vmtwra",
+      "id": "6",
+      "name": "kicker-5-label",
+      "bbox": [
+        112,
+        36,
+        420,
+        20
+      ],
+      "geometry": "rect",
+      "text": "INTERNAL BOTTLENECK",
+      "textPreview": "INTERNAL BOTTLENECK",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "fontSize": 12,
+        "typeface": "Malgun Gothic",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "INTERNAL BOTTLENECK"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "INTERNAL BOTTLENECK",
+          "runs": [
+            {
+              "index": 1,
+              "text": "INTERNAL BOTTLENECK",
+              "fontSize": 12,
+              "typeface": "Malgun Gothic",
+              "color": "#006241",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/oj2t83it",
+      "id": "7",
+      "bbox": [
+        56,
+        74,
+        620,
+        78
+      ],
+      "geometry": "rect",
+      "text": "예쁜 상품보다 정확한 상품 정보와\n빠른 응대가 운영 병목입니다.",
+      "textPreview": "예쁜 상품보다 정확한 상품 정보와 | 빠른 응대가 운영 병목입니다.",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "Malgun Gothic",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "예쁜 상품보다 정확한 상품 정보와"
+          },
+          {
+            "index": 2,
+            "text": "빠른 응대가 운영 병목입니다."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "예쁜 상품보다 정확한 상품 정보와",
+          "runs": [
+            {
+              "index": 1,
+              "text": "예쁜 상품보다 정확한 상품 정보와",
+              "fontSize": 30,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "빠른 응대가 운영 병목입니다.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "빠른 응대가 운영 병목입니다.",
+              "fontSize": 30,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z25kb6xk",
+      "id": "8",
+      "bbox": [
+        58,
+        158,
+        580,
+        34
+      ],
+      "geometry": "rect",
+      "text": "작은 쇼핑몰에서는 상품 등록, 문의, 리뷰/반품 정리가 대표와 소수 운영자에게 몰립니다.",
+      "textPreview": "작은 쇼핑몰에서는 상품 등록, 문의, 리뷰/반품 정리가 대표와 소수 운영자에게 몰립니다.",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Malgun Gothic",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "작은 쇼핑몰에서는 상품 등록, 문의, 리뷰/반품 정리가 대표와 소수 운영자에게 몰립니다."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "작은 쇼핑몰에서는 상품 등록, 문의, 리뷰/반품 정리가 대표와 소수 운영자에게 몰립니다.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "작은 쇼핑몰에서는 상품 등록, 문의, 리뷰/반품 정리가 대표와 소수 운영자에게 몰립니다.",
+              "fontSize": 14,
+              "typeface": "Malgun Gothic",
+              "color": "#66645E"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6hcrmhk3",
+      "id": "9",
+      "bbox": [
+        66,
+        242,
+        226,
+        140
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F2F0EB",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gr2p8nqx",
+      "id": "10",
+      "bbox": [
+        84,
+        258,
+        190,
+        28
+      ],
+      "geometry": "rect",
+      "text": "상품 등록",
+      "textPreview": "상품 등록",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "fontSize": 17,
+        "typeface": "Malgun Gothic",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "상품 등록"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "상품 등록",
+          "runs": [
+            {
+              "index": 1,
+              "text": "상품 등록",
+              "fontSize": 17,
+              "typeface": "Malgun Gothic",
+              "color": "#006241",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9cvixcze",
+      "id": "11",
+      "bbox": [
+        84,
+        294,
+        190,
+        76
+      ],
+      "geometry": "rect",
+      "text": "소재·색상·사이즈·수납력 정리",
+      "textPreview": "소재·색상·사이즈·수납력 정리",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "fontSize": 13,
+        "typeface": "Malgun Gothic",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "소재·색상·사이즈·수납력 정리"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "소재·색상·사이즈·수납력 정리",
+          "runs": [
+            {
+              "index": 1,
+              "text": "소재·색상·사이즈·수납력 정리",
+              "fontSize": 13,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ylc7u54z",
+      "id": "12",
+      "bbox": [
+        326,
+        242,
+        226,
+        140
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F2F0EB",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r65wjudg",
+      "id": "13",
+      "bbox": [
+        344,
+        258,
+        190,
+        28
+      ],
+      "geometry": "rect",
+      "text": "고객 문의",
+      "textPreview": "고객 문의",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "fontSize": 17,
+        "typeface": "Malgun Gothic",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "고객 문의"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "고객 문의",
+          "runs": [
+            {
+              "index": 1,
+              "text": "고객 문의",
+              "fontSize": 17,
+              "typeface": "Malgun Gothic",
+              "color": "#006241",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g3ex0nux",
+      "id": "14",
+      "bbox": [
+        344,
+        294,
+        190,
+        76
+      ],
+      "geometry": "rect",
+      "text": "배송·반품·코디 질문 반복",
+      "textPreview": "배송·반품·코디 질문 반복",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "fontSize": 13,
+        "typeface": "Malgun Gothic",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "배송·반품·코디 질문 반복"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "배송·반품·코디 질문 반복",
+          "runs": [
+            {
+              "index": 1,
+              "text": "배송·반품·코디 질문 반복",
+              "fontSize": 13,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5o7qpg3e",
+      "id": "15",
+      "bbox": [
+        66,
+        408,
+        226,
+        140
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F2F0EB",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yxobm58z",
+      "id": "16",
+      "bbox": [
+        84,
+        424,
+        190,
+        28
+      ],
+      "geometry": "rect",
+      "text": "상세페이지",
+      "textPreview": "상세페이지",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "fontSize": 17,
+        "typeface": "Malgun Gothic",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "상세페이지"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "상세페이지",
+          "runs": [
+            {
+              "index": 1,
+              "text": "상세페이지",
+              "fontSize": 17,
+              "typeface": "Malgun Gothic",
+              "color": "#006241",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nih4byhg",
+      "id": "17",
+      "bbox": [
+        84,
+        460,
+        190,
+        76
+      ],
+      "geometry": "rect",
+      "text": "상품별 강점과 사용 장면 작성",
+      "textPreview": "상품별 강점과 사용 장면 작성",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "fontSize": 13,
+        "typeface": "Malgun Gothic",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "상품별 강점과 사용 장면 작성"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "상품별 강점과 사용 장면 작성",
+          "runs": [
+            {
+              "index": 1,
+              "text": "상품별 강점과 사용 장면 작성",
+              "fontSize": 13,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g7adsji5",
+      "id": "18",
+      "bbox": [
+        326,
+        408,
+        226,
+        140
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F2F0EB",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9s36hcrm",
+      "id": "19",
+      "bbox": [
+        344,
+        424,
+        190,
+        28
+      ],
+      "geometry": "rect",
+      "text": "리뷰/반품",
+      "textPreview": "리뷰/반품",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "fontSize": 17,
+        "typeface": "Malgun Gothic",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "리뷰/반품"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "리뷰/반품",
+          "runs": [
+            {
+              "index": 1,
+              "text": "리뷰/반품",
+              "fontSize": 17,
+              "typeface": "Malgun Gothic",
+              "color": "#006241",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/twra5gbq",
+      "id": "20",
+      "bbox": [
+        344,
+        460,
+        190,
+        76
+      ],
+      "geometry": "rect",
+      "text": "사유가 흩어져 개선에 못 쓰임",
+      "textPreview": "사유가 흩어져 개선에 못 쓰임",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "fontSize": 13,
+        "typeface": "Malgun Gothic",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "사유가 흩어져 개선에 못 쓰임"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "사유가 흩어져 개선에 못 쓰임",
+          "runs": [
+            {
+              "index": 1,
+              "text": "사유가 흩어져 개선에 못 쓰임",
+              "fontSize": 13,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4byhgn29",
+      "id": "21",
+      "bbox": [
+        56,
+        684,
+        620,
+        16
+      ],
+      "geometry": "rect",
+      "text": "Source: Lily AI, Product Attributes 101; generated visual uses no embedded text",
+      "textPreview": "Source: Lily AI, Product Attributes 101; generated visual uses no embedded text",
+      "resolvedFontSize": 9,
+      "resolvedTextStyle": {
+        "fontSize": 9,
+        "typeface": "Malgun Gothic",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Source: Lily AI, Product Attributes 101; generated visual uses no embedded text"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Source: Lily AI, Product Attributes 101; generated visual uses no embedded text",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Source: Lily AI, Product Attributes 101; generated visual uses no embedded text",
+              "fontSize": 9,
+              "typeface": "Malgun Gothic",
+              "color": "#66645E"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bq1oryts",
+      "id": "22",
+      "bbox": [
+        696,
+        684,
+        34,
+        16
+      ],
+      "geometry": "rect",
+      "text": "05",
+      "textPreview": "05",
+      "resolvedFontSize": 10,
+      "resolvedTextStyle": {
+        "fontSize": 10,
+        "typeface": "Malgun Gothic",
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "05"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "05",
+          "runs": [
+            {
+              "index": 1,
+              "text": "05",
+              "fontSize": 10,
+              "typeface": "Malgun Gothic",
+              "color": "#66645E"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

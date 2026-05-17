@@ -1,0 +1,1076 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/ke4go6",
+    "id": "ke4go6",
+    "slide": 6,
+    "layoutId": "3e454a8c-0127-449f-b972-e050a12100ed",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "d6441843-a824-41e5-afc0-3d2b18dc03fa",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Malgun Gothic"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "3e454a8c-0127-449f-b972-e050a12100ed",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "d6441843-a824-41e5-afc0-3d2b18dc03fa",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "d6441843-a824-41e5-afc0-3d2b18dc03fa",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6psfil0r",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#F2F0EB",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dcbulwva",
+      "id": "2",
+      "name": "kicker-6-marker",
+      "bbox": [
+        56,
+        34,
+        42,
+        26
+      ],
+      "geometry": "rect",
+      "fillColor": "#1E3932",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kre1w7mp",
+      "id": "3",
+      "bbox": [
+        56,
+        38,
+        42,
+        18
+      ],
+      "geometry": "rect",
+      "text": "06",
+      "textPreview": "06",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "Malgun Gothic",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "06"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "06",
+          "runs": [
+            {
+              "index": 1,
+              "text": "06",
+              "fontSize": 11,
+              "typeface": "Malgun Gothic",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vixczed8",
+      "id": "4",
+      "name": "kicker-6-label",
+      "bbox": [
+        112,
+        36,
+        420,
+        20
+      ],
+      "geometry": "rect",
+      "text": "CODEX AUTOMATION 1",
+      "textPreview": "CODEX AUTOMATION 1",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "fontSize": 12,
+        "typeface": "Malgun Gothic",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "CODEX AUTOMATION 1"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "CODEX AUTOMATION 1",
+          "runs": [
+            {
+              "index": 1,
+              "text": "CODEX AUTOMATION 1",
+              "fontSize": 12,
+              "typeface": "Malgun Gothic",
+              "color": "#006241",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2x4nap4r",
+      "id": "5",
+      "bbox": [
+        56,
+        74,
+        850,
+        72
+      ],
+      "geometry": "rect",
+      "text": "상품 원본 정보를 고객이 이해하는 상세페이지와 광고 문구로 바꿉니다.",
+      "textPreview": "상품 원본 정보를 고객이 이해하는 상세페이지와 광고 문구로 바꿉니다.",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "Malgun Gothic",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "상품 원본 정보를 고객이 이해하는 상세페이지와 광고 문구로"
+          },
+          {
+            "index": 2,
+            "text": "바꿉니다."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "상품 원본 정보를 고객이 이해하는 상세페이지와 광고 문구로 바꿉니다.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "상품 원본 정보를 고객이 이해하는 상세페이지와 광고 문구로 바꿉니다.",
+              "fontSize": 30,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/donyd0z6",
+      "id": "6",
+      "bbox": [
+        58,
+        148,
+        700,
+        42
+      ],
+      "geometry": "rect",
+      "text": "Codex는 상품 속성을 정리하고, 반복 콘텐츠 초안을 빠르게 만드는 작업 도구로 활용합니다.",
+      "textPreview": "Codex는 상품 속성을 정리하고, 반복 콘텐츠 초안을 빠르게 만드는 작업 도구로 활용합니다.",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Malgun Gothic",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Codex는 상품 속성을 정리하고, 반복 콘텐츠 초안을 빠르게 만드는 작업 도구로 활용합니다."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Codex는 상품 속성을 정리하고, 반복 콘텐츠 초안을 빠르게 만드는 작업 도구로 활용합니다.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Codex는 상품 속성을 정리하고, 반복 콘텐츠 초안을 빠르게 만드는 작업 도구로 활용합니다.",
+              "fontSize": 14,
+              "typeface": "Malgun Gothic",
+              "color": "#66645E"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/k3q5o7qp",
+      "id": "7",
+      "bbox": [
+        82,
+        262,
+        300,
+        190
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vu9knih4",
+      "id": "8",
+      "bbox": [
+        106,
+        292,
+        252,
+        28
+      ],
+      "geometry": "rect",
+      "text": "원본 정보",
+      "textPreview": "원본 정보",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "Malgun Gothic",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "원본 정보"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "원본 정보",
+          "runs": [
+            {
+              "index": 1,
+              "text": "원본 정보",
+              "fontSize": 22,
+              "typeface": "Malgun Gothic",
+              "color": "#006241",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/29gr2p8n",
+      "id": "9",
+      "bbox": [
+        124,
+        342,
+        216,
+        78
+      ],
+      "geometry": "rect",
+      "text": "사진\n소재\n사이즈\n가격",
+      "textPreview": "사진 | 소재 | 사이즈 | 가격",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "fontSize": 16,
+        "typeface": "Malgun Gothic",
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "사진"
+          },
+          {
+            "index": 2,
+            "text": "소재"
+          },
+          {
+            "index": 3,
+            "text": "사이즈"
+          },
+          {
+            "index": 4,
+            "text": "가격"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "사진",
+          "runs": [
+            {
+              "index": 1,
+              "text": "사진",
+              "fontSize": 16,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "소재",
+          "runs": [
+            {
+              "index": 1,
+              "text": "소재",
+              "fontSize": 16,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "사이즈",
+          "runs": [
+            {
+              "index": 1,
+              "text": "사이즈",
+              "fontSize": 16,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "text": "가격",
+          "runs": [
+            {
+              "index": 1,
+              "text": "가격",
+              "fontSize": 16,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kre1w7mp",
+      "id": "10",
+      "bbox": [
+        392,
+        356,
+        82,
+        3
+      ],
+      "geometry": "rect",
+      "fillColor": "#00754A",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dcbulwva",
+      "id": "11",
+      "bbox": [
+        464,
+        349,
+        14,
+        14
+      ],
+      "geometry": "triangle",
+      "fillColor": "#00754A",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6psfil0r",
+      "id": "12",
+      "bbox": [
+        490,
+        262,
+        300,
+        190
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1E3932",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/val87ed8",
+      "id": "13",
+      "bbox": [
+        514,
+        292,
+        252,
+        28
+      ],
+      "geometry": "rect",
+      "text": "Codex 정리",
+      "textPreview": "Codex 정리",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "Malgun Gothic",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Codex 정리"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Codex 정리",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Codex 정리",
+              "fontSize": 22,
+              "typeface": "Malgun Gothic",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/k3q5o7qp",
+      "id": "14",
+      "bbox": [
+        532,
+        342,
+        216,
+        78
+      ],
+      "geometry": "rect",
+      "text": "속성 추출\n고객 언어 변환\n초안 생성",
+      "textPreview": "속성 추출 | 고객 언어 변환 | 초안 생성",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "fontSize": 16,
+        "typeface": "Malgun Gothic",
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "속성 추출"
+          },
+          {
+            "index": 2,
+            "text": "고객 언어 변환"
+          },
+          {
+            "index": 3,
+            "text": "초안 생성"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "속성 추출",
+          "runs": [
+            {
+              "index": 1,
+              "text": "속성 추출",
+              "fontSize": 16,
+              "typeface": "Malgun Gothic",
+              "color": "rgba(255, 255, 255, 0.86667)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "고객 언어 변환",
+          "runs": [
+            {
+              "index": 1,
+              "text": "고객 언어 변환",
+              "fontSize": 16,
+              "typeface": "Malgun Gothic",
+              "color": "rgba(255, 255, 255, 0.86667)"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "초안 생성",
+          "runs": [
+            {
+              "index": 1,
+              "text": "초안 생성",
+              "fontSize": 16,
+              "typeface": "Malgun Gothic",
+              "color": "rgba(255, 255, 255, 0.86667)"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/donyd0z6",
+      "id": "15",
+      "bbox": [
+        800,
+        356,
+        82,
+        3
+      ],
+      "geometry": "rect",
+      "fillColor": "#00754A",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2x4nap4r",
+      "id": "16",
+      "bbox": [
+        872,
+        349,
+        14,
+        14
+      ],
+      "geometry": "triangle",
+      "fillColor": "#00754A",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vixczed8",
+      "id": "17",
+      "bbox": [
+        898,
+        262,
+        300,
+        190
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kf6dcbul",
+      "id": "18",
+      "bbox": [
+        922,
+        292,
+        252,
+        28
+      ],
+      "geometry": "rect",
+      "text": "운영 산출물",
+      "textPreview": "운영 산출물",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "Malgun Gothic",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "운영 산출물"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "운영 산출물",
+          "runs": [
+            {
+              "index": 1,
+              "text": "운영 산출물",
+              "fontSize": 22,
+              "typeface": "Malgun Gothic",
+              "color": "#006241",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d0z61032",
+      "id": "19",
+      "bbox": [
+        940,
+        342,
+        216,
+        78
+      ],
+      "geometry": "rect",
+      "text": "상세페이지\n광고 문구\nFAQ\nSEO 문구",
+      "textPreview": "상세페이지 | 광고 문구 | FAQ | SEO 문구",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "fontSize": 16,
+        "typeface": "Malgun Gothic",
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "상세페이지"
+          },
+          {
+            "index": 2,
+            "text": "광고 문구"
+          },
+          {
+            "index": 3,
+            "text": "FAQ"
+          },
+          {
+            "index": 4,
+            "text": "SEO 문구"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "상세페이지",
+          "runs": [
+            {
+              "index": 1,
+              "text": "상세페이지",
+              "fontSize": 16,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "광고 문구",
+          "runs": [
+            {
+              "index": 1,
+              "text": "광고 문구",
+              "fontSize": 16,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "FAQ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "FAQ",
+              "fontSize": 16,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "text": "SEO 문구",
+          "runs": [
+            {
+              "index": 1,
+              "text": "SEO 문구",
+              "fontSize": 16,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dsji5sne",
+      "id": "20",
+      "bbox": [
+        96,
+        512,
+        1080,
+        86
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#D4E9E2",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/o7qpg3ex",
+      "id": "21",
+      "bbox": [
+        114,
+        528,
+        1044,
+        28
+      ],
+      "geometry": "rect",
+      "text": "가방 카테고리에서 특히 중요한 속성",
+      "textPreview": "가방 카테고리에서 특히 중요한 속성",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "fontSize": 17,
+        "typeface": "Malgun Gothic",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "가방 카테고리에서 특히 중요한 속성"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "가방 카테고리에서 특히 중요한 속성",
+          "runs": [
+            {
+              "index": 1,
+              "text": "가방 카테고리에서 특히 중요한 속성",
+              "fontSize": 17,
+              "typeface": "Malgun Gothic",
+              "color": "#1E3932",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vmtwra5g",
+      "id": "22",
+      "bbox": [
+        114,
+        564,
+        1044,
+        22
+      ],
+      "geometry": "rect",
+      "text": "소재감, 무게감, 수납력, 스트랩 길이, 출근용/여행용/하객룩 같은 사용 상황을 고객 언어로 정리합니다.",
+      "textPreview": "소재감, 무게감, 수납력, 스트랩 길이, 출근용/여행용/하객룩 같은 사용 상황을 고객 언어로 정리합니다.",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "fontSize": 13,
+        "typeface": "Malgun Gothic",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "소재감, 무게감, 수납력, 스트랩 길이, 출근용/여행용/하객룩 같은 사용 상황을 고객 언어로 정리합니다."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "소재감, 무게감, 수납력, 스트랩 길이, 출근용/여행용/하객룩 같은 사용 상황을 고객 언어로 정리합니다.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "소재감, 무게감, 수납력, 스트랩 길이, 출근용/여행용/하객룩 같은 사용 상황을 고객 언어로 정리합니다.",
+              "fontSize": 13,
+              "typeface": "Malgun Gothic",
+              "color": "#1B1B1B"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/61032lsz",
+      "id": "23",
+      "bbox": [
+        56,
+        684,
+        900,
+        16
+      ],
+      "geometry": "rect",
+      "text": "Sources: Lily AI, Product Attributes 101; McKinsey, Generative AI in fashion",
+      "textPreview": "Sources: Lily AI, Product Attributes 101; McKinsey, Generative AI in fashion",
+      "resolvedFontSize": 9,
+      "resolvedTextStyle": {
+        "fontSize": 9,
+        "typeface": "Malgun Gothic",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Sources: Lily AI, Product Attributes 101; McKinsey, Generative AI in fashion"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Sources: Lily AI, Product Attributes 101; McKinsey, Generative AI in fashion",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Sources: Lily AI, Product Attributes 101; McKinsey, Generative AI in fashion",
+              "fontSize": 9,
+              "typeface": "Malgun Gothic",
+              "color": "#66645E"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d4vmtwra",
+      "id": "24",
+      "bbox": [
+        1190,
+        684,
+        34,
+        16
+      ],
+      "geometry": "rect",
+      "text": "06",
+      "textPreview": "06",
+      "resolvedFontSize": 10,
+      "resolvedTextStyle": {
+        "fontSize": 10,
+        "typeface": "Malgun Gothic",
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "06"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "06",
+          "runs": [
+            {
+              "index": 1,
+              "text": "06",
+              "fontSize": 10,
+              "typeface": "Malgun Gothic",
+              "color": "#66645E"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}
